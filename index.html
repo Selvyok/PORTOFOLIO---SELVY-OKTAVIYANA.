@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selvy Oktaviyana — Executive Portfolio</title>
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Plus Jakarta Sans & Lora (Clean Executive Serif) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons via CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        serif: ['"Lora"', 'serif'],
+                    },
+                    colors: {
+                        pastel: {
+                            pinkLight: '#FFF5F8',
+                            pink: '#FCE7F3',
+                            pinkMedium: '#FBCFE8',
+                            blueLight: '#F0F9FF',
+                            blue: '#E0F2FE',
+                            blueMedium: '#BAE6FD',
+                            surface: '#F8FAFC'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Clean Print Styles for HRD PDF Export */
+        @media print {
+            header, .no-print, #copy-toast {
+                display: none !important;
+            }
+            body {
+                background: #ffffff !important;
+                color: #0f172a !important;
+            }
+            main {
+                padding-top: 0 !important;
+                padding-bottom: 0 !important;
+                max-width: 100% !important;
+            }
+            section {
+                break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body class="bg-pastel-surface text-slate-800 font-sans antialiased selection:bg-pastel-pinkMedium selection:text-pink-950">
+
+    <!-- Top Corporate Navigation Bar -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200/80 shadow-xs">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-2.5">
+                <div class="w-8 h-8 rounded-lg bg-gradient-to-br from-pink-400 to-sky-400 flex items-center justify-center text-white font-serif font-bold text-base shadow-xs">
+                    S
+                </div>
+                <div>
+                    <span class="font-bold text-slate-900 text-sm sm:text-base tracking-tight block leading-none">Selvy Oktaviyana</span>
+                    <span class="text-[11px] text-slate-500 font-medium">Admin Sales &amp; Keuangan</span>
+                </div>
+            </a>
+
+            <!-- Desktop Navigation -->
+            <nav class="hidden md:flex items-center gap-6 text-xs font-semibold text-slate-600">
+                <a href="#profil" class="hover:text-pink-600 transition-colors">Profil</a>
+                <a href="#pengalaman-kerja" class="hover:text-sky-600 transition-colors">Pengalaman Kerja</a>
+                <a href="#pengalaman-organisasi" class="hover:text-pink-600 transition-colors">Organisasi</a>
+                <a href="#kompetensi" class="hover:text-sky-600 transition-colors">Kompetensi</a>
+                <a href="#pendidikan" class="hover:text-pink-600 transition-colors">Pendidikan</a>
+            </nav>
+
+            <!-- Action Buttons -->
+            <div class="flex items-center gap-2">
+                <a href="#kontak" class="px-4 py-2 rounded-lg text-xs font-semibold bg-slate-900 text-white hover:bg-slate-800 transition-colors">
+                    Hubungi Kandidat
+                </a>
+                <button id="mobile-menu-btn" aria-label="Buka Menu" class="md:hidden p-2 rounded-lg text-slate-600 hover:bg-slate-100">
+                    <i data-lucide="menu" class="w-5 h-5"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-4 py-3 space-y-1">
+            <a href="#profil" class="block px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:bg-pastel-pinkLight">Profil Singkat</a>
+            <a href="#pengalaman-kerja" class="block px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:bg-pastel-blueLight">Pengalaman Kerja</a>
+            <a href="#pengalaman-organisasi" class="block px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:bg-pastel-pinkLight">Pengalaman Organisasi</a>
+            <a href="#kompetensi" class="block px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:bg-pastel-blueLight">Kompetensi &amp; Tools</a>
+            <a href="#pendidikan" class="block px-3 py-2 rounded-lg text-sm font-medium text-slate-700 hover:bg-pastel-pinkLight">Pendidikan &amp; Sertifikasi</a>
+        </div>
+    </header>
+
+    <!-- MAIN PORTFOLIO CONTAINER -->
+    <main class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 space-y-10">
+
+        <!-- 1. EXECUTIVE HERO PROFILE CARD -->
+        <section id="profil" class="bg-white rounded-2xl border border-slate-200/90 shadow-xs overflow-hidden">
+            <!-- Subtle Pastel Header Accent Banner -->
+            <div class="h-3 bg-gradient-to-r from-pastel-pinkMedium via-pink-200 to-pastel-blueMedium"></div>
+            
+            <div class="p-6 sm:p-10">
+                <div class="flex flex-col md:flex-row items-start md:items-center gap-6 sm:gap-8">
+                    <!-- Candidate Summary & Contact Metadata -->
+                    <div class="flex-1 space-y-3">
+                        <div class="flex flex-wrap items-center gap-2">
+                            <span class="px-3 py-1 rounded-md text-xs font-semibold bg-pastel-pinkLight text-pink-800 border border-pink-200/80">
+                                A journey of Knowledge, Care &amp; Impact
+                            </span>
+                            <span class="px-3 py-1 rounded-md text-xs font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200 flex items-center gap-1.5">
+                                <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span> Tersedia untuk Wawancara
+                            </span>
+                        </div>
+
+                        <div>
+                            <h1 class="font-serif text-3xl sm:text-4xl font-bold text-slate-900 tracking-tight">
+                                Selvy Oktaviyana
+                            </h1>
+                            <p class="text-base sm:text-lg font-semibold text-sky-700 mt-1">
+                                Admin Sales
+                            </p>
+                        </div>
+
+                        <p class="text-sm text-slate-600 leading-relaxed max-w-3xl">
+                            Lulusan Akuntansi dan Keuangan SMK Negeri 10 Jakarta tersertifikasi kompetensi BNSP (KKNI Level II) dengan rekam jejak kerja sebagai Admin Sales. Terampil dalam mengelola pesanan penjualan, penyusunan laporan keuangan (<em>petty cash</em> &amp; pengajuan dana) hingga pengarsipan dokumen operasional secara akurat dan sistematis.
+                        </p>
+
+                        <!-- Quick Contact Bar -->
+                        <div class="pt-2 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs font-medium text-slate-600">
+                            <a href="https://wa.me/62895390011090" target="_blank" rel="noopener noreferrer" class="flex items-center gap-1.5 hover:text-pink-600 transition-colors">
+                                <i data-lucide="phone" class="w-3.5 h-3.5 text-pink-500"></i>
+                                <span>0895-3900-11090</span>
+                            </a>
+                            <button onclick="copyEmail()" class="flex items-center gap-1.5 hover:text-sky-600 transition-colors">
+                                <i data-lucide="mail" class="w-3.5 h-3.5 text-sky-500"></i>
+                                <span>selvyoktaviyana@gmail.com</span>
+                            </button>
+                            <span class="flex items-center gap-1.5">
+                                <i data-lucide="map-pin" class="w-3.5 h-3.5 text-slate-400"></i>
+                                <span>Cawang, Jakarta Timur</span>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Key Highlights Bar (HRD Quick Scan Metrics) -->
+                <div class="mt-8 pt-6 border-t border-slate-100 grid grid-cols-1 sm:grid-cols-3 gap-4">
+                    <div class="p-3.5 rounded-xl bg-pastel-pinkLight/70 border border-pink-100">
+                        <p class="text-[11px] font-semibold uppercase tracking-wider text-pink-700">Pengalaman</p>
+                        <p class="text-lg font-bold text-slate-900 mt-0.5">4 Instansi</p>
+                        <p class="text-xs text-slate-600">Kerja, Magang &amp; PKL</p>
+                    </div>
+                    <div class="p-3.5 rounded-xl bg-pastel-blueLight/70 border border-sky-100">
+                        <p class="text-[11px] font-semibold uppercase tracking-wider text-sky-700">Nilai Akhir</p>
+                        <p class="text-lg font-bold text-slate-900 mt-0.5">87.58</p>
+                        <p class="text-xs text-slate-600">Akuntansi &amp; Keuangan</p>
+                    </div>
+                    <div class="p-3.5 rounded-xl bg-pastel-pinkLight/70 border border-pink-100">
+                        <p class="text-[11px] font-semibold uppercase tracking-wider text-pink-700">Sertifikasi</p>
+                        <p class="text-lg font-bold text-slate-900 mt-0.5">BNSP Level II</p>
+                        <p class="text-xs text-slate-600">Kompetensi Akuntansi</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. PENGALAMAN KERJA, MAGANG & PKL -->
+        <section id="pengalaman-kerja" class="bg-white rounded-2xl border border-slate-200/90 shadow-xs p-6 sm:p-9 space-y-6">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-4 border-b border-slate-100">
+                <div>
+                    <h2 class="font-serif text-2xl font-bold text-slate-900">Pengalaman Kerja &amp; Magang</h2>
+                    <p class="text-xs text-slate-500 mt-0.5">Riwayat kontribusi profesional di bidang administrasi penjualan, keuangan, dan kearsipan</p>
+                </div>
+                <span class="px-3 py-1 rounded-md text-xs font-semibold bg-pastel-blueLight text-sky-800 border border-sky-200 self-start sm:self-center">
+                    2022 – 2026
+                </span>
+            </div>
+
+            <div class="space-y-6">
+                <!-- Role 1: PT Arvia Pratama Tiara -->
+                <article class="relative pl-5 border-l-2 border-pink-300 space-y-2.5">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1">
+                        <div>
+                            <div class="flex flex-wrap items-center gap-2">
+                                <h3 class="text-base sm:text-lg font-bold text-slate-900">Admin Sales</h3>
+                                <span class="px-2.5 py-0.5 rounded-md text-[11px] font-semibold bg-pastel-pink text-pink-900">Full-time</span>
+                            </div>
+                            <p class="text-sm font-semibold text-pink-700">PT Arvia Pratama Tiara &bull; Jakarta Pusat</p>
+                        </div>
+                        <span class="text-xs font-bold text-slate-600 bg-slate-100 px-3 py-1 rounded-md self-start sm:self-center">
+                            Agu 2024 – Sep 2026
+                        </span>
+                    </div>
+                    <ul class="space-y-1.5 text-sm text-slate-600 list-disc list-inside marker:text-pink-400">
+                        <li>Menginput dan memantau data pesanan penjualan untuk memastikan proses berjalan lancar sesuai prosedur.</li>
+                        <li>Menyusun laporan penjualan berkala sebagai bahan evaluasi dan monitoring kinerja tim.</li>
+                        <li>Berkoordinasi dengan tim gudang terkait jadwal pengiriman barang agar pesanan diterima tepat waktu.</li>
+                        <li>Mengelola dan mengarsipkan dokumen administrasi meliputi faktur, surat jalan, pesanan penjualan, dan database pelanggan secara sistematis.</li>
+                        <li>Berkoordinasi dengan bagian <em>finance</em> terkait status pembayaran dan limit kredit pelanggan untuk kelancaran pembelian berikutnya.</li>
+                        <li>Menerima dan mencatat pesanan toko melalui telepon secara akurat dan responsif.</li>
+                    </ul>
+                    <div class="mt-3 p-3.5 rounded-xl bg-pastel-pinkLight/70 border border-pink-200/80 space-y-1.5">
+                        <p class="text-xs font-bold text-pink-800 flex items-center gap-1.5">
+                            <i data-lucide="award" class="w-3.5 h-3.5 text-pink-600"></i>
+                            <span>Pencapaian</span>
+                        </p>
+                        <ul class="space-y-1 text-xs text-slate-700 list-disc list-inside marker:text-pink-500">
+                            <li>Mempertahankan akurasi proses pesanan dan pengarsipan faktur/surat jalan sehingga mempercepat proses rekonsiliasi data bersama tim gudang dan <em>finance</em>.</li>
+                            <li>Meningkatkan kelancaran alur pemrosesan pesanan toko harian melalui pemantauan aktif limit kredit pelanggan dan jadwal pengiriman.</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- Role 2: PT Roswell Group Indonesia -->
+                <article class="relative pl-5 border-l-2 border-sky-300 space-y-2.5">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1">
+                        <div>
+                            <div class="flex flex-wrap items-center gap-2">
+                                <h3 class="text-base sm:text-lg font-bold text-slate-900">Admin</h3>
+                                <span class="px-2.5 py-0.5 rounded-md text-[11px] font-semibold bg-pastel-blue text-sky-900">Magang</span>
+                            </div>
+                            <p class="text-sm font-semibold text-sky-700">PT Roswell Group Indonesia &bull; Jakarta Utara</p>
+                        </div>
+                        <span class="text-xs font-bold text-slate-600 bg-slate-100 px-3 py-1 rounded-md self-start sm:self-center">
+                            Apr 2024 – Jul 2024
+                        </span>
+                    </div>
+                    <ul class="space-y-1.5 text-sm text-slate-600 list-disc list-inside marker:text-sky-400">
+                        <li>Menyusun laporan transaksi <em>petty cash</em> secara rutin untuk memastikan keakuratan pencatatan kas kecil.</li>
+                        <li>Menyusun laporan pengajuan dana operasional secara akurat guna mendukung kelancaran kegiatan tim.</li>
+                        <li>Mengarsipkan seluruh dokumen bukti pembayaran secara sistematis untuk menjaga keteraturan dan kemudahan audit.</li>
+                        <li>Berperan aktif sebagai kasir dalam pelaksanaan kegiatan <em>event</em> perusahaan.</li>
+                    </ul>
+                    <div class="mt-3 p-3.5 rounded-xl bg-pastel-blueLight/70 border border-sky-200/80 space-y-1.5">
+                        <p class="text-xs font-bold text-sky-800 flex items-center gap-1.5">
+                            <i data-lucide="award" class="w-3.5 h-3.5 text-sky-600"></i>
+                            <span>Pencapaian</span>
+                        </p>
+                        <ul class="space-y-1 text-xs text-slate-700 list-disc list-inside marker:text-sky-500">
+                            <li>Menjaga ketepatan pencatatan <em>petty cash</em> dan kelengkapan arsip bukti pembayaran tanpa selisih sehingga mempermudah proses verifikasi keuangan rutin.</li>
+                            <li>Mendukung kelancaran transaksi non-tunai secara tertib selama bertugas sebagai kasir pada kegiatan <em>event</em> perusahaan.</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- Role 3: PT Dutaraya Dinametro -->
+                <article class="relative pl-5 border-l-2 border-pink-200 space-y-2.5">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1">
+                        <div>
+                            <div class="flex flex-wrap items-center gap-2">
+                                <h3 class="text-base sm:text-lg font-bold text-slate-900">Admin</h3>
+                                <span class="px-2.5 py-0.5 rounded-md text-[11px] font-semibold bg-slate-100 text-slate-700">Praktik Kerja Lapangan</span>
+                            </div>
+                            <p class="text-sm font-semibold text-slate-700">PT Dutaraya Dinametro &bull; Jakarta Selatan</p>
+                        </div>
+                        <span class="text-xs font-bold text-slate-600 bg-slate-100 px-3 py-1 rounded-md self-start sm:self-center">
+                            Feb 2023 – Apr 2023
+                        </span>
+                    </div>
+                    <ul class="space-y-1.5 text-sm text-slate-600 list-disc list-inside marker:text-pink-300">
+                        <li>Menginput dan menyusun slip gaji karyawan secara tepat sesuai data rekapitulasi absensi dan tunjangan.</li>
+                        <li>Melakukan transaksi pembayaran serta penyetoran dana perusahaan ke bank dengan penuh ketelitian.</li>
+                    </ul>
+                </article>
+
+                <!-- Role 4: KPP Badan Orang Asing -->
+                <article class="relative pl-5 border-l-2 border-sky-200 space-y-2.5">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1">
+                        <div>
+                            <div class="flex flex-wrap items-center gap-2">
+                                <h3 class="text-base sm:text-lg font-bold text-slate-900">Admin</h3>
+                                <span class="px-2.5 py-0.5 rounded-md text-[11px] font-semibold bg-slate-100 text-slate-700">Praktik Lapangan Kerja</span>
+                            </div>
+                            <p class="text-sm font-semibold text-slate-700">KPP Badan Orang Asing &bull; Jakarta Selatan</p>
+                        </div>
+                        <span class="text-xs font-bold text-slate-600 bg-slate-100 px-3 py-1 rounded-md self-start sm:self-center">
+                            Okt 2022 – Des 2022
+                        </span>
+                    </div>
+                    <ul class="space-y-1.5 text-sm text-slate-600 list-disc list-inside marker:text-sky-300">
+                        <li>Melakukan penyusunan, pengecekan kelengkapan, serta pengarsipan dokumen harian secara sistematis dan teliti.</li>
+                        <li>Berkontribusi dalam merekapitulasi data administrasi menggunakan Microsoft Excel secara akurat.</li>
+                        <li>Mengelola administrasi persuratan melalui pencatatan agenda, penomoran, serta pengarsipan surat masuk dan keluar secara tertib.</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <!-- 3. PENGALAMAN ORGANISASI (TERPISAH) -->
+        <section id="pengalaman-organisasi" class="bg-white rounded-2xl border border-slate-200/90 shadow-xs p-6 sm:p-9 space-y-5">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-4 border-b border-slate-100">
+                <div>
+                    <h2 class="font-serif text-2xl font-bold text-slate-900">Pengalaman Organisasi</h2>
+                    <p class="text-xs text-slate-500 mt-0.5">Rekam jejak komunikasi publik dan koordinasi lintas tim</p>
+                </div>
+                <span class="px-3 py-1 rounded-md text-xs font-semibold bg-pastel-pinkLight text-pink-800 border border-pink-200 self-start sm:self-center">
+                    Humas &amp; Koordinasi
+                </span>
+            </div>
+
+            <article class="p-5 sm:p-6 rounded-xl bg-gradient-to-r from-pastel-pinkLight/60 to-pastel-blueLight/60 border border-pink-100 space-y-3">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                    <div>
+                        <h3 class="text-base sm:text-lg font-bold text-slate-900">Humas (Hubungan Masyarakat)</h3>
+                        <p class="text-sm font-semibold text-pink-700">MPK (Majelis Perwakilan Kelas) &bull; SMK Negeri 10 Jakarta</p>
+                    </div>
+                    <span class="text-xs font-bold text-slate-700 bg-white px-3 py-1 rounded-md border border-slate-200 self-start sm:self-center">
+                        Okt 2022 – Okt 2023
+                    </span>
+                </div>
+
+                <ul class="grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-2 text-sm text-slate-600 list-disc list-inside marker:text-pink-400">
+                    <li>Menjadi penghubung informasi seluruh kegiatan antara anggota MPK, pengurus OSIS, dan warga sekolah.</li>
+                    <li>Menampung, mengumpulkan, dan meneruskan kritik, saran, serta ide siswa kepada pihak sekolah maupun OSIS.</li>
+                    <li>Membina persatuan dan kerja sama tim antar pengurus melalui pendekatan komunikasi yang efektif.</li>
+                    <li>Berpartisipasi aktif dalam perencanaan dan pelaksanaan berbagai agenda kegiatan sekolah.</li>
+                </ul>
+            </article>
+        </section>
+
+        <!-- 4. KOMPETENSI PROFESIONAL & TOOLS -->
+        <section id="kompetensi" class="bg-white rounded-2xl border border-slate-200/90 shadow-xs p-6 sm:p-9 space-y-6">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-4 border-b border-slate-100">
+                <div>
+                    <h2 class="font-serif text-2xl font-bold text-slate-900">Kompetensi Profesional &amp; Tools</h2>
+                </div>
+            </div>
+
+            <!-- Layer 1: Software & Tools -->
+            <div class="space-y-3">
+                <h3 class="text-xs font-bold uppercase tracking-wider text-slate-500">1. Aplikasi &amp; Perangkat Lunak</h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
+                    <div class="p-4 rounded-xl bg-pastel-pinkLight/60 border border-pink-200/70 space-y-1.5">
+                        <span class="text-sm font-bold text-slate-900 block">Microsoft Excel</span>
+                        <p class="text-xs text-slate-600 leading-relaxed">Pivot Table, VLOOKUP, HLOOKUP, Rekap Penjualan &amp; Petty Cash</p>
+                    </div>
+
+                    <div class="p-4 rounded-xl bg-pastel-blueLight/60 border border-sky-200/70 space-y-1.5">
+                        <span class="text-sm font-bold text-slate-900 block">Spreadsheet</span>
+                        <p class="text-xs text-slate-600 leading-relaxed">Monitoring Order Real-time &amp; Kolaborasi Data Lintas Divisi</p>
+                    </div>
+
+                    <div class="p-4 rounded-xl bg-pastel-blueLight/60 border border-sky-200/70 space-y-1.5">
+                        <span class="text-sm font-bold text-slate-900 block">Microsoft Word</span>
+                        <p class="text-xs text-slate-600 leading-relaxed">Agenda Persuratan &amp; Laporan Administrasi</p>
+                    </div>
+
+                    <div class="p-4 rounded-xl bg-pastel-pinkLight/60 border border-pink-200/70 space-y-1.5">
+                        <span class="text-sm font-bold text-slate-900 block">Canva</span>
+                        <p class="text-xs text-slate-600 leading-relaxed">Penyusunan Visual Laporan Evaluasi &amp; Materi Presentasi Tim</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Layer 2: Soft Skills & Languages -->
+            <div class="space-y-3 pt-2">
+                <h3 class="text-xs font-bold uppercase tracking-wider text-slate-500">2. Soft Skills &amp; Kemampuan Bahasa</h3>
+                <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/70 flex flex-col md:flex-row md:items-center justify-between gap-4">
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 rounded-md text-xs font-semibold bg-pastel-pinkLight text-pink-900 border border-pink-200/70">Teliti &amp; Berorientasi Detail</span>
+                        <span class="px-3 py-1 rounded-md text-xs font-semibold bg-pastel-blueLight text-sky-900 border border-sky-200/70">Jujur &amp; Berintegritas</span>
+                        <span class="px-3 py-1 rounded-md text-xs font-semibold bg-pastel-pinkLight text-pink-900 border border-pink-200/70">Mudah Beradaptasi</span>
+                        <span class="px-3 py-1 rounded-md text-xs font-semibold bg-pastel-blueLight text-sky-900 border border-sky-200/70">Kerja Sama Tim</span>
+                    </div>
+                    <div class="text-xs shrink-0 border-t md:border-t-0 pt-2 md:pt-0 border-slate-200">
+                        <span class="text-slate-500 font-medium">Bahasa: </span>
+                        <span class="font-bold text-slate-800">Indonesia (Mahir) &bull; Inggris (Dasar)</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. PENDIDIKAN & SERTIFIKASI KOMPETENSI -->
+        <section id="pendidikan" class="bg-white rounded-2xl border border-slate-200/90 shadow-xs p-6 sm:p-9 space-y-5">
+            <div class="pb-4 border-b border-slate-100">
+                <h2 class="font-serif text-2xl font-bold text-slate-900">Pendidikan &amp; Sertifikasi Resmi</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                <!-- Education -->
+                <div class="p-5 rounded-xl bg-pastel-pinkLight/60 border border-pink-200/80 flex flex-col justify-between space-y-3">
+                    <div>
+                        <span class="text-xs font-bold text-pink-700">Lulus Tahun 2024</span>
+                        <h3 class="text-lg font-bold text-slate-900 mt-1">SMK Negeri 10 Jakarta</h3>
+                        <p class="text-sm font-medium text-slate-700">Jurusan Akuntansi dan Keuangan &bull; Jakarta Timur</p>
+                    </div>
+                    <div class="pt-3 border-t border-pink-200/60 flex items-center justify-between text-xs">
+                        <span class="font-semibold text-slate-600">Nilai Akhir Kelulusan</span>
+                        <span class="px-2.5 py-1 rounded-md bg-white font-bold text-pink-800 border border-pink-200">87.58</span>
+                    </div>
+                </div>
+
+                <!-- BNSP Certification -->
+                <div class="p-5 rounded-xl bg-pastel-blueLight/60 border border-sky-200/80 flex flex-col justify-between space-y-3">
+                    <div>
+                        <span class="text-xs font-bold text-sky-700">Sertifikat Kompetensi Nasional (BNSP)</span>
+                        <h3 class="text-base font-bold text-slate-900 mt-1 leading-snug">
+                            KKNI Level II On The Competency Of Accounting And Financial Institutions
+                        </h3>
+                    </div>
+                    <div class="pt-3 border-t border-sky-200/60 flex items-center gap-2 text-xs font-semibold text-sky-800">
+                        <i data-lucide="shield-check" class="w-4 h-4 text-sky-600 shrink-0"></i>
+                        <span>Terverifikasi Kompeten Bidang Akuntansi &amp; Lembaga Keuangan</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. KONTAK & CALL TO ACTION REKRUTER -->
+        <section id="kontak" class="bg-gradient-to-r from-pastel-pinkLight via-white to-pastel-blueLight rounded-2xl border border-pink-200/80 shadow-xs p-6 sm:p-9">
+            <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+                <div class="space-y-1.5 max-w-xl">
+                    <span class="text-xs font-bold uppercase tracking-wider text-pink-600">Kontak Kandidat</span>
+                    <h2 class="font-serif text-2xl font-bold text-slate-900">Tertarik untuk Mengundang Wawancara?</h2>
+                    <p class="text-sm text-slate-600">
+                        Silakan hubungi saya melalui WhatsApp atau Email untuk penjadwalan wawancara maupun informasi lebih lanjut.
+                    </p>
+                </div>
+
+                <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 w-full md:w-auto">
+                    <a href="https://wa.me/62895390011090" target="_blank" rel="noopener noreferrer" class="px-5 py-3 rounded-xl bg-slate-900 text-white text-xs sm:text-sm font-semibold hover:bg-slate-800 transition-colors flex items-center justify-center gap-2 shadow-xs">
+                        <i data-lucide="phone" class="w-4 h-4 text-pink-300"></i>
+                        <span>WhatsApp: 0895-3900-11090</span>
+                    </a>
+                    <button onclick="copyEmail()" class="px-5 py-3 rounded-xl bg-white hover:bg-pastel-blueLight text-slate-800 border border-sky-200 text-xs sm:text-sm font-semibold transition-colors flex items-center justify-center gap-2">
+                        <i data-lucide="copy" class="w-4 h-4 text-sky-600"></i>
+                        <span>Salin Email</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Minimal Footer -->
+    <footer class="border-t border-slate-200 bg-white py-6">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500">
+            <p>&copy; 2026 Selvy Oktaviyana &bull; Portofolio Lamaran Kerja Profesional</p>
+            <p class="font-serif italic text-slate-700">"A journey of Knowledge, Care &amp; Impact"</p>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div id="copy-toast" class="fixed bottom-5 right-5 z-50 bg-slate-900 text-white text-xs font-semibold px-4 py-3 rounded-xl shadow-lg opacity-0 translate-y-2 pointer-events-none transition-all duration-300 flex items-center gap-2">
+        <i data-lucide="check-circle" class="w-4 h-4 text-pink-400"></i>
+        <span>Email selvyoktaviyana@gmail.com berhasil disalin!</span>
+    </div>
+
+    <script>
+        // Render Lucide Icons
+        lucide.createIcons();
+
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
+
+        // Copy Email to Clipboard (iFrame-safe)
+        function copyEmail() {
+            const tempInput = document.createElement('input');
+            tempInput.value = 'selvyoktaviyana@gmail.com';
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+
+            const toast = document.getElementById('copy-toast');
+            toast.classList.remove('opacity-0', 'translate-y-2');
+            setTimeout(() => {
+                toast.classList.add('opacity-0', 'translate-y-2');
+            }, 2500);
+        }
+    </script>
+</body>
+</html>
